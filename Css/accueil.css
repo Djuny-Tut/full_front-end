@@ -1,0 +1,213 @@
+:root{
+    --primarBackgroundColor : #141E39;
+    --backgoundSecondary : #ffffff;
+    --backgroundTertiary : #000000;
+    --boutonBackground : #262626;
+    --infosstudyPrimary : #325ECB;
+    --infosstudySecondary : #E45801;
+    --infosstudyTertiary : #C3C8D6;
+    --infosstudyHoverlay : #E45801;
+    --infosstudySecondHoverlay : #9D84EC;
+    --infosstudySecondBlue : #677EB8;
+}
+
+
+.margeText{
+    margin-top: 10rem;
+}
+
+.heroTexte{
+    font-size:1.5rem;
+    font-weight: bold;
+}
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.imageGrillePhone{
+    display: block;
+    width: 100%;
+    height: 40vh;
+    border-top-right-radius: 2rem;
+    border-top-left-radius: 2rem;
+    background-color: var(--infosstudySecondHoverlay);
+}
+
+.imageGrille{
+    display: block;
+    width: 100%;
+    height: 40vh;
+    border-top-right-radius: 2rem;
+    border-top-left-radius: 2rem;
+    background-color: var(--infosstudySecondHoverlay);
+}
+
+.espace{
+    width: 50%;
+    padding: 0.5rem;
+}
+
+.domaines{
+    border-radius: 0.5rem;
+    background-color: rgba(255, 255, 255, 0.3);
+    border: 0.1rem solid var(--infosstudySecondHoverlay);
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 0.5rem;
+}
+
+.brands{
+    border-radius: 0.5rem;
+    background-color: rgba(255, 255, 255, 0.3);
+    border: 0.1rem solid var(--infosstudySecondHoverlay);
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 0.5rem;
+}
+
+.projetContat{
+    border-radius: 0.5rem;
+    background-color: var(--infosstudyHoverlay);
+    border: 0.1rem solid var(--infosstudySecondHoverlay);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 0.5rem;
+    margin-left: 0.5rem;
+}
+
+.projets{
+    border-radius: 0.5rem;
+    background-color: rgba(255, 255, 255, 0.3);
+    border: 0.1rem solid var(--infosstudySecondHoverlay);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 0.5rem;
+    margin-right: 0.5rem;
+}
+
+.domaineword{
+    background-color: transparent;
+    border: 0.01rem solid transparent;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.domaineButton{
+    background-color: var(--backgroundTertiary);
+    border: 0.01rem solid transparent;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    transition: all 0.3s ease-in;
+}
+.domaineButton:hover{
+    background-color: var(--infosstudyPrimary);
+}
+
+.domaineslink{
+    color: var(--backgoundSecondary);
+    text-decoration: none
+}  
+
+.compagnyTestimonials{
+    width: 100%;
+    padding: 0.5rem;
+}
+
+.brands{
+    border-radius: 0.5rem;
+    background-color: rgba(255, 255, 255, 0.3);
+    border: 0.1rem solid var(--infosstudySecondHoverlay);
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 0.5rem;
+}
+
+.brands div img{
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+}
+
+.brands div img:hover {
+    filter: grayscale(0%);
+  }
+
+.cardbackground{
+    background: transparent;
+}
+
+.serviceImage{
+    opacity: 0.9;
+}
+
+
+
+
+
+
+@media screen and (min-width:760px) {
+    .espace{
+        width: 85%;
+        padding: 0.5rem;
+    }
+    .domaines{
+        border-radius: 0.5rem;
+        flex-direction: row;
+        padding: 0.5rem;
+    }
+
+    .heroTexte{
+        font-size:2rem;
+        font-weight: bolder;
+    }
+
+}
+
+@media screen and (min-width:1040px) {
+
+    .heroTexte{
+        font-size:3rem;
+    }
+
+    .espace{
+        width: 70%;
+    }
+
+    .projetContat{
+        margin-left: 1rem;
+    }
+
+    .projets{
+        margin-right: 1rem;
+    }
+    
+}
+
+@media screen and (min-width:1640px) {
+    .heroTexte{
+        font-size:6rem;
+        font-weight: bolder;
+    }
+    .laptop{
+        display: block;
+    }
+} 

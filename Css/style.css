@@ -1,0 +1,212 @@
+:root{
+    --primarBackgroundColor : #141E39;
+    --backgoundSecondary : #ffffff;
+    --backgroundTertiary : #000000;
+    --infosstudyPrimary : #325ECB;
+    --infosstudySecondary : #E45801;
+    --infosstudyTertiary : #C3C8D6;
+    --infosstudyHoverlay : #E45801;
+    --infosstudySecondBlue : #677EB8;
+    --infosstudySecondHoverlay : #9D84EC;
+}
+
+@font-face {
+    font-family: barlow;
+    src: url(../Css/Polices/Barlow-Black.ttf);
+}
+@font-face {
+    font-family: barlowRegular;
+    src: url(../Css/Polices/Barlow-Regular.ttf);
+}
+
+*{
+    font-family: barlowRegular;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    color: var(--backgoundSecondary);
+}
+
+
+#bodyBackground{
+    background-color: var(--primarBackgroundColor);
+}
+
+.infosBrand{
+    background-color: var(--infosstudyTertiary) ;
+}
+.icon{
+    color: var(--infosstudySecondary);
+}
+.iconFooter{
+    color: var(--infosstudySecondary);
+}
+
+.linkButton{
+    background: linear-gradient(to right, #2E2E2E, transparent);
+    border: 0.01rem solid transparent;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+    padding-right: 0.5rem;
+    padding-left: 0.5rem;
+}
+
+.link{
+    color: var(--backgoundSecondary);
+    text-decoration: none;
+}
+
+.navbardesign{
+    background-color: var(--primarBackgroundColor);
+    border-bottom:0.01rem solid var(--backgoundSecondary);
+}
+header{
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+.navButton{
+    text-decoration: none;
+    background: transparent;
+    color: var(--backgoundSecondary);
+    margin-left: 1rem;
+    margin-right: 1rem;
+    border: none;
+    border-radius: 0.3rem;
+    padding: 0.4rem;
+}
+.navButton:hover{
+    background-color: var(--infosstudySecondBlue);
+    color: var(--backgoundSecondary);
+}
+.contactButton{
+    text-decoration: none;
+    background-color: var(--infosstudyHoverlay);
+    color: var(--backgoundSecondary);
+    margin-left: 1rem;
+    border: none;
+    border-radius: 0.3rem;
+    padding: 0.4rem;
+    transition: padding 0.5ms ease-in;
+}
+.contactButton:hover{
+    padding: 0.5rem;
+}
+#panierNombre{
+    background-color: var(--infosstudyPrimary);
+}
+
+
+
+
+/* Main content style */
+.serviceButton{
+    background-color: var(--boutonBackground);
+    border: 0.01rem solid transparent;
+    border-radius: 0.3rem;
+    padding: 0.5rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    text-decoration: none;
+    color: var(--backgoundSecondary);
+    transition: all 0.3s ease-in;
+}
+.serviceButton:hover{
+    background-color: var(--infosstudyPrimary);
+}
+
+/* Main content style end */
+
+
+
+
+
+
+
+/* Footer element style */
+
+.footerBardesign{
+    background-color: var(--primarBackgroundColor);
+    border-top:0.01rem solid var(--backgoundSecondary);
+    display: flex;
+    justify-content:center ;
+}
+
+
+.social-icon {
+    background: linear-gradient(to bottom, #2E2E2E, transparent);
+    border: 0.01rem solid transparent; 
+    padding: 1rem;
+    border-radius: 0.3rem; 
+    text-decoration: none;
+    margin-left: 0.3rem;
+    margin-right: 0.3rem;
+}
+
+.footerButton{
+    text-decoration: none;
+    background: transparent;
+    color: var(--backgoundSecondary);
+    margin-left: 1rem;
+    margin-right: 1rem;
+    border: none;
+    border-radius: 0.3rem;
+    padding: 0.4rem;
+}
+.onglets li{
+    list-style: none;
+}
+#socialButton{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footerButton:hover{
+    color: var(--infosstudyHoverlay);
+}
+.footerContact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+html {
+    scrollbar-width: thin; /* épaisseurs possibles : auto, thin ou none */
+    scrollbar-color: var(--infosstudyHoverlay) var(--primarBackgroundColor); /* Curseur et arrière-plan */
+}
+
+
+
+
+
+
+
+@media screen and (min-width:720px){
+
+    #socialButton{
+        display: flex;
+        flex-direction: row;
+    }
+    .footerLigne{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .footerContact{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+@media screen and (min-width:1140px){
+    .footerLigne{
+        display: flex;
+        justify-content: space-between;
+    }
+    .onglets{
+        display: flex;
+        align-items: center;
+    }
+}

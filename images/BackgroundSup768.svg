@@ -1,0 +1,39 @@
+<svg width="402" height="647" viewBox="0 0 402 647" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g clip-path="url(#clip0_166_14)">
+<rect width="402" height="647" fill="white"/>
+<g clip-path="url(#clip1_166_14)" filter="url(#filter0_d_166_14)">
+<rect width="402" height="1169" fill="#141E39"/>
+<g filter="url(#filter1_f_166_14)">
+<path d="M201 361L357.751 90.25H44.2494L201 361Z" fill="#9D84EC"/>
+</g>
+<rect width="402" height="1169" fill="url(#pattern0_166_14)" fill-opacity="0.28"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_166_14" x="-13.3" y="-9.3" width="428.6" height="1195.6" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="6.65"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_166_14"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_166_14" result="shape"/>
+</filter>
+<filter id="filter1_f_166_14" x="-30.7506" y="15.25" width="463.501" height="420.75" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="37.5" result="effect1_foregroundBlur_166_14"/>
+</filter>
+<pattern id="pattern0_166_14" patternContentUnits="objectBoundingBox" width="0.079602" height="0.0273738">
+<use xlink:href="#image0_166_14" transform="scale(0.00248756 0.000855432)"/>
+</pattern>
+<clipPath id="clip0_166_14">
+<rect width="402" height="647" fill="white"/>
+</clipPath>
+<clipPath id="clip1_166_14">
+<rect width="402" height="1169" fill="white"/>
+</clipPath>
+<image id="image0_166_14" width="32" height="32" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA5klEQVR42u1WMQ7CMBA7KQNbt27Z2DpmY+MRuY2NrS/Kc4mlng5FIGE6AOIsWbfU7jWtaktHuWcSOfW5yItIImfpGtNtswgBu+GxM2OCqnoh9Bk0D0qfzGAgDEj9zOkdxTd3I+0g9KYDJ0zuBHyByUxgwCww6PO7r2A2Egss0BrpBQBc/IBK6LXWet24mof8NVprBwkEAj8Oz3vrCUYy74tAN5DuC2zejw8wdI5MpyXZF/xP+KRvIDeII9xVOMqYmDvi2iP7gwu4Af0NeWOCXqm+gHeGCVr+79FjRmxG44kKFSfzFbgB2H9a/oMniUIAAAAASUVORK5CYII="/>
+</defs>
+</svg>

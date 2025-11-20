@@ -1,0 +1,132 @@
+:root{
+    --primarBackgroundColor : #141E39;
+    --backgoundSecondary : #ffffff;
+    --backgroundTertiary : #000000;
+    --boutonBackground : #262626;
+    --infosstudyPrimary : #325ECB;
+    --infosstudySecondary : #E45801;
+    --infosstudyTertiary : #C3C8D6;
+    --infosstudyHoverlay : #E45801;
+    --infosstudySecondHoverlay : #9D84EC;
+    --infosstudySecondBlue : #677EB8;
+}
+
+.sectionsButton{
+    background-color: var(--backgroundTertiary);
+    border: 0.01rem solid transparent;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+}
+
+.espace{
+    width: 70%;
+    padding: 0.5rem;
+}
+
+.secteur{
+    border-radius: 1rem;
+    background-color: rgba(255, 255, 255, 0.3);
+    border: 0.1rem solid var(--infosstudySecondHoverlay);
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem;
+}
+.sectionsButton{
+    background-color: var(--backgroundTertiary);
+    border: 0.01rem solid transparent;
+    border-radius: 1.5rem;
+    padding: 0.5rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.sectionsButton:hover{
+    background: linear-gradient(to bottom, #c29ff0, transparent);
+    background-color: var(--infosstudySecondHoverlay);
+    border: 0.1rem solid var(--infosstudySecondHoverlay);
+    transition: all 0.2s ease;
+}
+
+.domaineslink{
+    color: var(--backgoundSecondary);
+    text-decoration: none
+}
+
+
+
+
+.optionCard{
+    padding: 2rem;
+    border: 0.01rem solid var(--boutonBackground);
+}
+#modalCustom1{
+    background-color: var(--primarBackgroundColor);
+}
+#modalCustom2{
+    background-color: var(--primarBackgroundColor);
+}
+#modalCustom3{
+    background-color: var(--primarBackgroundColor);
+}
+.modalInput input{
+    background-color: var(--primarBackgroundColor );
+    color: var(--backgoundSecondary);
+}
+.modalInput select{
+    background-color: var(--primarBackgroundColor );
+    color: var(--backgoundSecondary);
+}
+#panierButton1{
+    background-color: var(--infosstudySecondary);
+}
+#panierButton2{
+    background-color: var(--infosstudySecondary);
+}
+#panierButton3{
+    background-color: var(--infosstudySecondary);
+}
+
+#custombutton1{
+    color: var(--backgoundSecondary);
+    background-color: var(--boutonBackground);
+    transition: all 0.2ms ease-in;
+}
+#custombutton1:hover{
+    background-color: var(--infosstudyPrimary);
+}
+#custombutton2{
+    color: var(--backgoundSecondary);
+    background-color: var(--boutonBackground);
+    transition: all 0.2ms ease-in;
+}
+#custombutton2:hover{
+    background-color: var(--infosstudyPrimary);
+}
+#custombutton3{
+    color: var(--backgoundSecondary);
+    background-color: var(--boutonBackground);
+    transition: all 0.2ms ease-in;
+}
+#custombutton3:hover{
+    background-color: var(--infosstudyPrimary);
+}
+
+
+@media screen and (min-width:760px) {
+    .espace{
+        width: 85%;
+        padding: 0.5rem;
+    }
+    .secteur{
+        border-radius: 3rem;
+        flex-direction: row;
+        padding: 0.5rem;
+    }
+    .sectionsButton{
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+
+}

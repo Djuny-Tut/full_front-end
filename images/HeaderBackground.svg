@@ -1,0 +1,23 @@
+<svg width="1728" height="1194" viewBox="0 0 1728 1194" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g clip-path="url(#clip0_176_6)">
+<rect width="1728" height="1194" fill="#141E39"/>
+<rect width="1727" height="1185" fill="url(#pattern0_176_6)" fill-opacity="0.5"/>
+<g filter="url(#filter0_f_176_6)">
+<path d="M863.5 972L1305.61 207H421.394L863.5 972Z" fill="#9D84EC"/>
+</g>
+</g>
+<defs>
+<pattern id="pattern0_176_6" patternContentUnits="objectBoundingBox" width="0.0185292" height="0.0270042">
+<use xlink:href="#image0_176_6" transform="scale(0.000579039 0.000843882)"/>
+</pattern>
+<filter id="filter0_f_176_6" x="210.594" y="-3.8" width="1305.81" height="1186.6" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="105.4" result="effect1_foregroundBlur_176_6"/>
+</filter>
+<clipPath id="clip0_176_6">
+<rect width="1728" height="1194" fill="white"/>
+</clipPath>
+<image id="image0_176_6" width="32" height="32" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA5klEQVR42u1WMQ7CMBA7KQNbt27Z2DpmY+MRuY2NrS/Kc4mlng5FIGE6AOIsWbfU7jWtaktHuWcSOfW5yItIImfpGtNtswgBu+GxM2OCqnoh9Bk0D0qfzGAgDEj9zOkdxTd3I+0g9KYDJ0zuBHyByUxgwCww6PO7r2A2Egss0BrpBQBc/IBK6LXWet24mof8NVprBwkEAj8Oz3vrCUYy74tAN5DuC2zejw8wdI5MpyXZF/xP+KRvIDeII9xVOMqYmDvi2iP7gwu4Af0NeWOCXqm+gHeGCVr+79FjRmxG44kKFSfzFbgB2H9a/oMniUIAAAAASUVORK5CYII="/>
+</defs>
+</svg>

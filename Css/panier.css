@@ -1,0 +1,70 @@
+:root{
+    --primarBackgroundColor : #141E39;
+    --backgoundSecondary : #ffffff;
+    --backgroundTertiary : #000000;
+    --boutonBackground : #262626;
+    --infosstudyPrimary : #325ECB;
+    --infosstudySecondary : #E45801;
+    --infosstudyTertiary : #C3C8D6;
+    --infosstudyHoverlay : #E45801;
+    --infosstudySecondHoverlay : #9D84EC;
+    --infosstudySecondBlue : #677EB8;
+}
+
+
+.containerPaddding{
+    padding: 5rem;
+}
+.panierSection{
+    width: 90%;
+    padding: 5rem;
+    border: 0.1rem solid var(--backgoundSecondary) ;
+}
+
+#exitButton{
+    background-color: var(--infosstudySecondBlue);
+    color: var(--backgoundSecondary);
+}
+#exitButton:hover{
+    background-color: var(--infosstudyPrimary);
+}
+#dropButton2{
+    background-color: var(--infosstudyHoverlay);
+    color: var(--backgoundSecondary);
+    margin-left: 1rem;
+}
+#dropButton2:hover{
+    background-color: var(--infosstudyPrimary);
+}
+#dropButton3{
+    background-color: var(--infosstudyHoverlay);
+    color: var(--backgoundSecondary);
+    margin-left: 1rem;
+}
+#dropButton3:hover{
+    background-color: var(--infosstudyPrimary);
+}
+#dropButton1{
+    background-color: var(--infosstudyHoverlay);
+    color: var(--backgoundSecondary);
+    margin-left: 1rem;
+}
+#dropButton1:hover{
+    background-color: var(--infosstudyPrimary);
+}
+#dropButton4{
+    background-color: var(--infosstudyHoverlay);
+    color: var(--backgoundSecondary);
+    margin-left: 1rem;
+}
+#dropButton4:hover{
+    background-color: var(--infosstudyPrimary);
+}
+#dropButton{
+    background-color: var(--infosstudyHoverlay);
+    color: var(--backgoundSecondary);
+    margin-left: 1rem;
+}
+#dropButton:hover{
+    background-color: var(--infosstudyPrimary);
+}

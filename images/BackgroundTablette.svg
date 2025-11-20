@@ -1,0 +1,29 @@
+<svg width="744" height="832" viewBox="0 0 744 832" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g clip-path="url(#clip0_224_11)">
+<rect width="744" height="832" fill="white"/>
+<g clip-path="url(#clip1_224_11)">
+<rect width="744" height="1133" fill="#141E39"/>
+<rect width="741" height="1133" fill="url(#pattern0_224_11)" fill-opacity="0.5"/>
+<g filter="url(#filter0_f_224_11)">
+<path d="M371 681L666.315 170.25H75.6853L371 681Z" fill="#9D84EC"/>
+</g>
+</g>
+</g>
+<defs>
+<pattern id="pattern0_224_11" patternContentUnits="objectBoundingBox" width="0.0431849" height="0.0282436">
+<use xlink:href="#image0_224_11" transform="scale(0.00134953 0.000882613)"/>
+</pattern>
+<filter id="filter0_f_224_11" x="-72.6147" y="21.95" width="887.229" height="807.35" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="74.15" result="effect1_foregroundBlur_224_11"/>
+</filter>
+<clipPath id="clip0_224_11">
+<rect width="744" height="832" fill="white"/>
+</clipPath>
+<clipPath id="clip1_224_11">
+<rect width="744" height="1133" fill="white"/>
+</clipPath>
+<image id="image0_224_11" width="32" height="32" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA5klEQVR42u1WMQ7CMBA7KQNbt27Z2DpmY+MRuY2NrS/Kc4mlng5FIGE6AOIsWbfU7jWtaktHuWcSOfW5yItIImfpGtNtswgBu+GxM2OCqnoh9Bk0D0qfzGAgDEj9zOkdxTd3I+0g9KYDJ0zuBHyByUxgwCww6PO7r2A2Egss0BrpBQBc/IBK6LXWet24mof8NVprBwkEAj8Oz3vrCUYy74tAN5DuC2zejw8wdI5MpyXZF/xP+KRvIDeII9xVOMqYmDvi2iP7gwu4Af0NeWOCXqm+gHeGCVr+79FjRmxG44kKFSfzFbgB2H9a/oMniUIAAAAASUVORK5CYII="/>
+</defs>
+</svg>
